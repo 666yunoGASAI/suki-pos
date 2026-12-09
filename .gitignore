@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dev-dist/
+test-results/
+playwright-report/
+reports/
+.stryker-tmp/
+.vercel
+*.log
+.DS_Store
+playwright.sandbox.config.ts
